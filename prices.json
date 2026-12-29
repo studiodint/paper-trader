@@ -1,12 +1,8 @@
 {
   "AAPL": {
-    "price": 345.67,
-    "prevClose": 328.73,
+    "price": 343.76,
+    "prevClose": 337.76,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 332.89
-      },
       {
         "d": "Oct 7, 2026",
         "c": 333.63
@@ -242,18 +238,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 345.67
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 343.76
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "MSFT": {
-    "price": 466.63,
-    "prevClose": 439.2,
+    "price": 463.73,
+    "prevClose": 452.15,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 525.18
-      },
       {
         "d": "Oct 7, 2026",
         "c": 529.3
@@ -489,18 +485,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 466.63
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 463.73
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "GOOGL": {
-    "price": 292.91,
-    "prevClose": 279.92,
+    "price": 290.16,
+    "prevClose": 282.49,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 346.47
-      },
       {
         "d": "Oct 7, 2026",
         "c": 347.68
@@ -736,18 +732,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 292.91
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 290.16
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "META": {
-    "price": 736.89,
-    "prevClose": 703.8,
+    "price": 729.11,
+    "prevClose": 712.46,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 741.9
-      },
       {
         "d": "Oct 7, 2026",
         "c": 738.88
@@ -983,18 +979,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 736.89
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 729.11
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "TSLA": {
-    "price": 393.52,
-    "prevClose": 376.03,
+    "price": 385.83,
+    "prevClose": 393.33,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 378.73
-      },
       {
         "d": "Oct 7, 2026",
         "c": 380.68
@@ -1230,18 +1226,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 393.52
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 385.83
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "NVDA": {
-    "price": 141.83,
-    "prevClose": 137.77,
+    "price": 141.85,
+    "prevClose": 141.22,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 238.9
-      },
       {
         "d": "Oct 7, 2026",
         "c": 239.24
@@ -1477,18 +1473,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 141.83
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 141.85
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "AMD": {
-    "price": 481.1,
-    "prevClose": 507.18,
+    "price": 484.13,
+    "prevClose": 512.84,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 631.75
-      },
       {
         "d": "Oct 7, 2026",
         "c": 649.42
@@ -1724,18 +1720,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 481.1
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 484.13
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "DIS": {
-    "price": 136.27,
-    "prevClose": 126.37,
+    "price": 135.3,
+    "prevClose": 129.12,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 103.61
-      },
       {
         "d": "Oct 7, 2026",
         "c": 104.03
@@ -1971,18 +1967,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 136.27
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 135.3
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "NFLX": {
-    "price": 65.59,
-    "prevClose": 60.48,
+    "price": 64.6,
+    "prevClose": 61.53,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 67.5
-      },
       {
         "d": "Oct 7, 2026",
         "c": 68.69
@@ -2218,18 +2214,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 65.59
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 64.6
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "RBLX": {
-    "price": 77.61,
-    "prevClose": 71.48,
+    "price": 78.48,
+    "prevClose": 71.85,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 44.58
-      },
       {
         "d": "Oct 7, 2026",
         "c": 45.56
@@ -2465,18 +2461,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 77.61
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 78.48
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "SPOT": {
-    "price": 621.6,
-    "prevClose": 582.15,
+    "price": 619.51,
+    "prevClose": 598.79,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 483.05
-      },
       {
         "d": "Oct 7, 2026",
         "c": 488.13
@@ -2712,18 +2708,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 621.6
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 619.51
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "NTDOY": {
-    "price": 14.35,
-    "prevClose": 13.15,
+    "price": 14.44,
+    "prevClose": 13.82,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 12.32
-      },
       {
         "d": "Oct 7, 2026",
         "c": 12.34
@@ -2959,18 +2955,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 14.35
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 14.44
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "TTWO": {
-    "price": 211.25,
-    "prevClose": 205.49,
+    "price": 210.2,
+    "prevClose": 210.01,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 203.46
-      },
       {
         "d": "Oct 7, 2026",
         "c": 202.53
@@ -3206,18 +3202,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 211.25
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 210.2
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "WBD": {
     "price": 30.95,
     "prevClose": 30.95,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 30.95
-      },
       {
         "d": "Oct 7, 2026",
         "c": 30.95
@@ -3453,18 +3449,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 30.95
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 30.95
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "AMZN": {
-    "price": 274.21,
-    "prevClose": 259.43,
+    "price": 274.04,
+    "prevClose": 264.38,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 251.4
-      },
       {
         "d": "Oct 7, 2026",
         "c": 256.29
@@ -3700,18 +3696,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 274.21
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 274.04
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "NKE": {
-    "price": 33.29,
-    "prevClose": 34.01,
+    "price": 33.69,
+    "prevClose": 31.75,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 33.96
-      },
       {
         "d": "Oct 7, 2026",
         "c": 34.61
@@ -3947,18 +3943,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 33.29
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 33.69
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "MCD": {
-    "price": 287.03,
-    "prevClose": 279.68,
+    "price": 287.81,
+    "prevClose": 282.6,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 233.04
-      },
       {
         "d": "Oct 7, 2026",
         "c": 232.45
@@ -4194,18 +4190,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 287.03
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 287.81
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "SBUX": {
-    "price": 106.66,
-    "prevClose": 102.78,
+    "price": 107.89,
+    "prevClose": 104.88,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 94.43
-      },
       {
         "d": "Oct 7, 2026",
         "c": 96.11
@@ -4441,18 +4437,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 106.66
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 107.89
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "KO": {
-    "price": 94.07,
-    "prevClose": 92.79,
+    "price": 94.86,
+    "prevClose": 93.38,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 86.51
-      },
       {
         "d": "Oct 7, 2026",
         "c": 86.17
@@ -4688,18 +4684,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 94.07
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 94.86
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "CMG": {
-    "price": 37.17,
-    "prevClose": 34.59,
+    "price": 36.84,
+    "prevClose": 35.73,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 30.85
-      },
       {
         "d": "Oct 7, 2026",
         "c": 30.9
@@ -4935,18 +4931,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 37.17
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 36.84
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "PEP": {
-    "price": 141.93,
-    "prevClose": 136.47,
+    "price": 141.34,
+    "prevClose": 139.37,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 125.65
-      },
       {
         "d": "Oct 7, 2026",
         "c": 125.71
@@ -5182,18 +5178,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 141.93
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 141.34
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "DUOL": {
-    "price": 169.0,
-    "prevClose": 172.18,
+    "price": 172.68,
+    "prevClose": 176.68,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 147.1
-      },
       {
         "d": "Oct 7, 2026",
         "c": 148.13
@@ -5429,18 +5425,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 169.0
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 172.68
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "CAVA": {
-    "price": 54.37,
-    "prevClose": 54.68,
+    "price": 54.41,
+    "prevClose": 56.45,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 54.1
-      },
       {
         "d": "Oct 7, 2026",
         "c": 52.64
@@ -5676,18 +5672,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 54.37
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 54.41
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "CELH": {
-    "price": 34.38,
-    "prevClose": 34.58,
+    "price": 33.05,
+    "prevClose": 35.8,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 27.52
-      },
       {
         "d": "Oct 7, 2026",
         "c": 27.29
@@ -5923,18 +5919,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 34.38
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 33.05
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "ELF": {
-    "price": 96.14,
-    "prevClose": 111.44,
+    "price": 96.47,
+    "prevClose": 111.8,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 103.75
-      },
       {
         "d": "Oct 7, 2026",
         "c": 102.79
@@ -6170,18 +6166,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 96.14
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 96.47
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "RDDT": {
-    "price": 115.27,
-    "prevClose": 100.53,
+    "price": 112.08,
+    "prevClose": 107.84,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 150.42
-      },
       {
         "d": "Oct 7, 2026",
         "c": 148.95
@@ -6417,18 +6413,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 115.27
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 112.08
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "HOOD": {
-    "price": 76.64,
-    "prevClose": 72.43,
+    "price": 73.83,
+    "prevClose": 73.14,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 114.11
-      },
       {
         "d": "Oct 7, 2026",
         "c": 112.0
@@ -6664,18 +6660,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 76.64
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 73.83
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "ONON": {
-    "price": 28.65,
-    "prevClose": 28.67,
+    "price": 28.68,
+    "prevClose": 28.5,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 31.88
-      },
       {
         "d": "Oct 7, 2026",
         "c": 33.13
@@ -6911,18 +6907,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 28.65
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 28.68
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "SOFI": {
-    "price": 13.36,
-    "prevClose": 12.61,
+    "price": 13.15,
+    "prevClose": 13.13,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 15.92
-      },
       {
         "d": "Oct 7, 2026",
         "c": 15.76
@@ -7158,18 +7154,18 @@
       {
         "d": "Dec 26, 2026",
         "c": 13.36
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 13.15
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   },
   "PLTR": {
-    "price": 208.16,
-    "prevClose": 194.8,
+    "price": 206.82,
+    "prevClose": 204.26,
     "history": [
-      {
-        "d": "Oct 6, 2026",
-        "c": 189.4
-      },
       {
         "d": "Oct 7, 2026",
         "c": 192.07
@@ -7405,8 +7401,12 @@
       {
         "d": "Dec 26, 2026",
         "c": 208.16
+      },
+      {
+        "d": "Dec 29, 2026",
+        "c": 206.82
       }
     ],
-    "updatedAt": "Dec 26, 2026 market close"
+    "updatedAt": "Dec 29, 2026 market close"
   }
 }
